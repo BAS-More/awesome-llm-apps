@@ -1,7 +1,7 @@
 anthropic==0.116.0
 numpy==2.5.1
 openai==2.45.0
-pydantic-ai==2.10.0
+pydantic-ai==2.53.0
 pypdf==7.2.0
 python-dotenv==1.2.4
-streamlit==1.66.1
+streamlit==1.68.0
