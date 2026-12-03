@@ -15,7 +15,7 @@
     "@copilotkit/runtime": "1.59.2",
     "@copilotkit/shared": "1.59.2",
     "hono": "^4.13.16",
-    "next": "16.4.5",
+    "next": "16.5.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "zod": "^4.6.6"
