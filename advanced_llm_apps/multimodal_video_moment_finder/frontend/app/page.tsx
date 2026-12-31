@@ -141,7 +141,7 @@ export default function Home() {
     const t0 = Date.now();
 
     try {
-      const body: any = { query: textQuery, top_k: 5 };
+      const body: { query: string; top_k: number; video_id?: string } = { query: textQuery, top_k: 5 };
       if (selectedVideo) body.video_id = selectedVideo;
       const res = await fetch(`${API}/find-moment-text`, {
         method: "POST",
